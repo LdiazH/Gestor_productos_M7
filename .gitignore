@@ -1,0 +1,71 @@
+# Archivos y carpetas de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de entorno virtual (venv)
+venv/
+env/
+.venv/
+ENV/
+
+# Archivos de configuración de entorno
+*.env
+.env.*
+
+# Archivos de base de datos locales (no subir sqlite)
+db.sqlite3
+
+# Archivos de logs
+*.log
+
+# Configuración de IDEs / editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación / cache
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Archivos estáticos y media generados automáticamente
+/static/
+media/
+staticfiles/
+
+# Archivos de migraciones (opcional, ver nota)
+# Si trabajas en equipo, las migraciones normalmente SÍ deben subirse.
+# migrations/ solo se ignora en entornos de pruebas personales.
+# */migrations/
+
+# Archivos de cobertura de pruebas
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# Archivos temporales
+*.tmp
+*.swp
+*.bak
+
+# Archivos generados por Jupyter o análisis
+.ipynb_checkpoints
+
+# Configuración de Docker (opcional)
+*.pid
+docker-compose.override.yml
+
+# Archivos de node/npm (si usas frontend con npm)
+node_modules/
+package-lock.json

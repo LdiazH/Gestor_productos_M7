@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}Borrar Producto {% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card">
+    <div class=" card-header bg-danger text-white">
+        <h4>Eliminar Producto</h4>
+    </div>
+    <div class="card-body">
+        <p>¿Seguro que deseas eliminar el productos <strong> {{ object.nombre}} </strong>?</p>
+        <form method="POST">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-danger">Si, Eliminar</button>
+            <a href="{% url 'lista_productos' %}" class="btn btn-light">Cancelar</a>
+        </form>
+
+    </div>
+</div>
+
+</div>
+
+{% endblock %}

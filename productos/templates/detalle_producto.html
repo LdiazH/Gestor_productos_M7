@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block title %}Detalle producto {% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header bg-warning text-white">
+            <h5>{{ producto.nombre }}</h5>
+        </div>
+        <div class="card-body">
+            <p>
+                <strong>Descripcion:</strong> {{ producto.descripcion }}
+            </p>
+            <p>
+                <strong>Precio:</strong> {{ producto.precio }}
+            </p>
+            <p>
+                <strong>Categoria:</strong> {{ producto.categoria}}
+            </p>
+            <p> <strong>Etiquetas:</strong></p>
+                <ul>
+                    {% for e in producto.etiquetas.all %}
+                        <li>{{ e.nombre }}</li>
+                    {% empty %}
+                        <li>No tiene etiquetas</li>
+                    {% endfor %}
+                </ul>
+
+        </div>
+    
+    </div>
+       
+</div>
+{% endblock %}
